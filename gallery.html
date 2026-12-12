@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(160px, 1fr)); gap:14px; width:min(760px, 100%); margin:32px auto 0; }
+    .tile { aspect-ratio:1; border-radius:14px; border:1px solid #2a2618; display:grid; place-items:end start; padding:12px; color:#111; font-weight:700; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html" aria-current="page">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <div>
+      <h1>Gallery</h1>
+      <p>Built on its own branch, then merged into main with a pull request.</p>
+      <div class="grid">
+        <div class="tile" style="background:linear-gradient(135deg,#fff1a8,#facc15)">Amber</div>
+        <div class="tile" style="background:linear-gradient(135deg,#facc15,#f59e0b)">Gold</div>
+        <div class="tile" style="background:linear-gradient(135deg,#f59e0b,#b45309)">Honey</div>
+        <div class="tile" style="background:linear-gradient(135deg,#fde68a,#fbbf24)">Butter</div>
+        <div class="tile" style="background:linear-gradient(135deg,#fef3c7,#fcd34d)">Cream</div>
+        <div class="tile" style="background:linear-gradient(135deg,#fbbf24,#d97706)">Saffron</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
