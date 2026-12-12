@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <main>
+    <div>
+      <h1>Contact</h1>
+      <p>Say hello. This form is a demo and doesn't send anything yet.</p>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks!'">
+        <input placeholder="Your name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="4" placeholder="Message"></textarea>
+        <button>Send</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
